@@ -1,0 +1,1038 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>中韩日产字幕八通_中日韩字幕资源整合_官方视频字幕平台</title>
+<meta name="description" content="中韩日产字幕八通官方网站，专注中韩日影视字幕整理与多语字幕视频内容生态，为字幕爱好者提供高清正版字幕资源与创作者社区。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b2a4a'/%3E%3Crect x='12' y='22' width='40' height='22' rx='5' fill='%23f2c14e'/%3E%3Crect x='17' y='27' width='16' height='4' rx='2' fill='%231b2a4a'/%3E%3Crect x='17' y='34' width='24' height='4' rx='2' fill='%231b2a4a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --navy:#1b2a4a;
+  --navy2:#243a63;
+  --gold:#f2c14e;
+  --gold-d:#d9a42c;
+  --ink:#1e2430;
+  --muted:#5b6577;
+  --line:#e3e7ef;
+  --bg:#f6f8fc;
+  --white:#ffffff;
+  --radius:14px;
+  --head-h:112px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head-h) + 10px)}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3,h4{line-height:1.3;font-weight:800}
+h2{font-size:clamp(1.4rem,2.4vw,2rem);letter-spacing:.5px}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem)}
+p{color:var(--muted)}
+.kw{color:var(--navy);font-weight:800}
+.gold{color:var(--gold-d)}
+.btn{
+  display:inline-flex;align-items:center;gap:.4em;justify-content:center;
+  padding:.62em 1.3em;border-radius:999px;font-weight:700;font-size:.92rem;
+  border:1.5px solid transparent;cursor:pointer;transition:.25s ease;background:var(--navy);color:#fff;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(27,42,74,.22)}
+.btn.gold{background:var(--gold);color:var(--navy)}
+.btn.gold:hover{box-shadow:0 10px 22px rgba(242,193,78,.4)}
+.btn.ghost{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn.ghost.dark{border-color:var(--navy);color:var(--navy)}
+.btn.sm{padding:.4em .95em;font-size:.8rem}
+.tag{
+  display:inline-block;font-size:.72rem;padding:.16em .6em;border-radius:999px;
+  background:rgba(27,42,74,.07);color:var(--navy2);font-weight:600;margin:0 .3em .35em 0;
+}
+.tag.gold{background:rgba(242,193,78,.22);color:#8a6400}
+
+/* ---------- 公告条 + 页头 吸顶 ---------- */
+.sticky-head{position:sticky;top:0;z-index:80}
+.notice{
+  background:var(--navy);color:#eaf0ff;font-size:.8rem;
+  padding:.42rem 0;overflow:hidden;
+}
+.notice .wrap{display:flex;align-items:center;gap:.7rem}
+.notice .pill{
+  background:var(--gold);color:var(--navy);font-weight:800;font-size:.7rem;
+  padding:.1em .55em;border-radius:4px;flex:none;letter-spacing:.5px;
+}
+.notice-track{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-header{
+  background:rgba(255,255,255,.94);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.hd-inner{display:flex;align-items:center;gap:1.2rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;flex:none}
+.logo-mark{
+  width:42px;height:42px;border-radius:11px;background:var(--navy);
+  display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:1.05rem;letter-spacing:-.5px;
+}
+.logo-txt b{display:block;font-size:1.02rem;letter-spacing:.5px;color:var(--navy)}
+.logo-txt span{display:block;font-size:.64rem;color:var(--muted);letter-spacing:1.4px}
+.nav{display:flex;gap:.2rem;margin-left:auto;flex-wrap:wrap}
+.nav a{
+  font-size:.88rem;font-weight:600;padding:.45em .8em;border-radius:8px;color:#39435a;transition:.2s;
+}
+.nav a:hover{background:rgba(27,42,74,.06);color:var(--navy)}
+.hd-tools{display:flex;align-items:center;gap:.5rem;flex:none}
+.search-box{display:flex;align-items:center;background:#f1f4fa;border:1.5px solid var(--line);border-radius:999px;padding:.15rem .15rem .15rem .8rem}
+.search-box input{border:0;background:transparent;outline:0;font-size:.84rem;width:150px;font-family:inherit;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--navy);color:#fff;width:30px;height:30px;border-radius:50%;
+  cursor:pointer;font-size:.9rem;line-height:1;transition:.2s;
+}
+.search-box button:hover{background:var(--navy2)}
+.search-tip{font-size:.76rem;color:var(--gold-d);font-weight:600;min-height:1.1em;text-align:right;padding-right:2px}
+.burger{display:none;border:1.5px solid var(--line);background:#fff;border-radius:10px;width:44px;height:44px;cursor:pointer;font-size:1.2rem;color:var(--navy)}
+.mobile-nav{display:none;flex-direction:column;border-top:1px solid var(--line);padding:.5rem 0 .8rem}
+.mobile-nav a{padding:.6em .4em;font-weight:600;font-size:.95rem;color:#39435a;border-radius:8px}
+.mobile-nav a:hover{background:rgba(27,42,74,.06)}
+.mobile-nav.open{display:flex}
+
+/* ---------- 首屏：全幅主视觉背景 + 浮动文字 ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#15213c 0%,#1b2a4a 45%,#2a4370 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 70% at 82% 18%,rgba(242,193,78,.22),transparent 60%),
+             radial-gradient(50% 60% at 12% 90%,rgba(88,140,255,.22),transparent 62%);
+  pointer-events:none;
+}
+.hero .wrap{position:relative;z-index:2;padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2.6rem,5vw,4rem)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45em;font-size:.76rem;font-weight:700;letter-spacing:1px;
+  background:rgba(242,193,78,.16);border:1px solid rgba(242,193,78,.45);color:var(--gold);
+  padding:.3em .9em;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.85rem,4.4vw,3.1rem);letter-spacing:1px;color:#fff;line-height:1.22}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero-lead{margin-top:1rem;color:#cdd8ee;font-size:clamp(.92rem,1.3vw,1.02rem);max-width:34em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:2rem;max-width:560px}
+.hero-stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:.8rem .9rem}
+.hero-stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.7rem);color:var(--gold);letter-spacing:.5px}
+.hero-stat span{font-size:.74rem;color:#b9c6e0}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.18);
+  box-shadow:0 30px 60px rgba(5,12,28,.45);background:#0e1729;
+}
+.hero-visual .frame img{width:100%;height:auto;aspect-ratio:16/11;object-fit:cover}
+.hero-float{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;color:var(--ink);border-radius:12px;
+  padding:.6rem .9rem;box-shadow:0 14px 30px rgba(6,15,33,.35);display:flex;align-items:center;gap:.6rem;
+  font-size:.78rem;font-weight:700;
+}
+.hero-float .dot{width:9px;height:9px;border-radius:50%;background:#2fbf71;box-shadow:0 0 0 4px rgba(47,191,113,.2)}
+
+/* ---------- 通用区块 ---------- */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.sec-head p{max-width:46em;font-size:.92rem;margin-top:.5rem}
+.eyebrow{font-size:.74rem;font-weight:800;letter-spacing:2px;color:var(--gold-d);text-transform:uppercase}
+.hr-gold{width:46px;height:4px;border-radius:2px;background:var(--gold);margin-bottom:.7rem}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);transition:.28s ease;min-width:0}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(27,42,74,.12);border-color:#cfd8ea}
+
+/* ---------- 视频：两列图文卡片 ---------- */
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3rem}
+.video-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.28s ease;min-width:0}
+.video-card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(27,42,74,.12)}
+.video-cover{position:relative;aspect-ratio:16/9;overflow:hidden;background:#dde4f0}
+.video-cover img{width:100%;height:100%;object-fit:cover}
+.play-ic{
+  position:absolute;right:10px;bottom:10px;width:34px;height:34px;border-radius:50%;
+  background:rgba(255,255,255,.92);display:grid;place-items:center;color:var(--navy);font-size:.8rem;
+}
+.dur{position:absolute;left:10px;bottom:10px;background:rgba(9,16,30,.75);color:#fff;font-size:.7rem;padding:.1em .5em;border-radius:4px}
+.video-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.video-body h3{font-size:1.02rem;color:var(--ink)}
+.video-body p{font-size:.84rem}
+.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;font-size:.74rem;color:#7a849a;margin-top:auto}
+.meta-row .author{font-weight:700;color:var(--navy2)}
+.act-row{display:flex;gap:.4rem;flex-wrap:wrap;padding-top:.6rem;border-top:1px dashed var(--line)}
+.act{
+  font-size:.74rem;font-weight:700;border:1px solid var(--line);background:#fff;color:#4a5568;
+  border-radius:999px;padding:.28em .8em;cursor:pointer;transition:.18s;font-family:inherit;
+}
+.act:hover{border-color:var(--navy);color:var(--navy)}
+.act.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.act.fav.on{background:#fde8ec;color:#d23f5b;border-color:#f5c3cd}
+
+/* 文字列表条目 */
+.list-items{display:flex;flex-direction:column;gap:.7rem;margin-top:1.2rem}
+.list-item{
+  display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:1rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;transition:.22s;
+}
+.list-item:hover{border-color:#c7d3e8;box-shadow:0 10px 22px rgba(27,42,74,.08)}
+.list-item .no{font-weight:900;font-size:1.05rem;color:var(--gold-d);letter-spacing:-1px}
+.list-item h4{font-size:.95rem;margin-bottom:.2rem}
+.list-item .sub{font-size:.78rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.6rem}
+.list-item .sub b{color:var(--navy2)}
+
+/* ---------- 关键词解析（长文） ---------- */
+.essay{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.4rem,3vw,2.6rem)}
+.essay h3{margin-top:1.8rem;margin-bottom:.6rem;color:var(--navy);display:flex;align-items:center;gap:.55rem}
+.essay h3::before{content:"";width:10px;height:10px;border-radius:3px;background:var(--gold);flex:none}
+.essay h3:first-of-type{margin-top:1.1rem}
+.essay p{font-size:.93rem;margin-bottom:.7rem;text-align:justify}
+.essay .quote{
+  border-left:4px solid var(--gold);background:#fafbfe;padding:.8rem 1rem;border-radius:0 10px 10px 0;
+  font-size:.9rem;color:var(--navy2);margin:1rem 0;font-weight:600;
+}
+.essay-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.5fr);gap:1.6rem;align-items:start}
+.side-note{background:var(--navy);color:#dfe7f6;border-radius:var(--radius);padding:1.2rem 1.2rem 1.4rem}
+.side-note h4{color:var(--gold);font-size:.9rem;letter-spacing:1px;margin-bottom:.8rem}
+.side-note ul{list-style:none;display:flex;flex-direction:column;gap:.7rem;font-size:.82rem}
+.side-note li{display:flex;gap:.6rem;color:#c6d2e8}
+.side-note li b{color:#fff;flex:none}
+
+/* ---------- 专题 ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem}
+.topic{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;display:flex;flex-direction:column;gap:.6rem}
+.topic .status{font-size:.7rem;font-weight:800;color:#0d7a4c;background:#e3f7ec;padding:.14em .6em;border-radius:999px;align-self:flex-start}
+.topic .status.soon{color:#8a6400;background:#fdf3d7}
+.topic ul{list-style:none;display:flex;flex-direction:column;gap:.45rem;font-size:.82rem;margin-top:.2rem}
+.topic li{padding-left:1rem;position:relative;color:var(--muted)}
+.topic li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--gold-d)}
+
+/* ---------- 作者：双列简介 ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
+.author-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:grid;grid-template-columns:64px minmax(0,1fr);gap:1rem;align-items:start}
+.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:900;color:#fff;font-size:1.3rem;flex:none;letter-spacing:-1px}
+.author-card .a-head{display:flex;align-items:baseline;gap:.5rem;flex-wrap:wrap}
+.author-card .a-head b{font-size:.98rem;color:var(--navy)}
+.author-card .a-head span{font-size:.72rem;color:var(--gold-d);font-weight:700}
+.author-card .a-stat{font-size:.74rem;color:#7a849a;margin:.2rem 0 .45rem;display:flex;gap:.9rem;flex-wrap:wrap}
+.author-card .a-stat b{color:var(--navy2)}
+.author-card p{font-size:.82rem}
+.author-card .a-actions{margin-top:.6rem}
+
+/* ---------- 评价：双列短评 ---------- */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem}
+.comment .c-top{display:flex;align-items:center;gap:.6rem;margin-bottom:.5rem}
+.comment .c-av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:800;color:#fff;flex:none}
+.comment .c-top b{font-size:.85rem;color:var(--navy)}
+.comment .c-top span{font-size:.7rem;color:#9aa4b8;margin-left:auto}
+.comment p{font-size:.83rem;line-height:1.65}
+.stars{color:var(--gold-d);font-size:.78rem;letter-spacing:2px}
+
+/* ---------- FAQ ---------- */
+.faq{display:flex;flex-direction:column;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.faq summary{font-weight:700;cursor:pointer;font-size:.92rem;color:var(--navy);list-style:none;display:flex;justify-content:space-between;gap:1rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--gold-d);font-weight:800}
+.faq details[open] summary::after{content:"－"}
+.faq p{font-size:.85rem;margin-top:.6rem}
+
+/* ---------- 动态 + 合作 ---------- */
+.news-log{list-style:none;display:flex;flex-direction:column;gap:.8rem}
+.news-log li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:1rem;padding-bottom:.8rem;border-bottom:1px dashed var(--line)}
+.news-log li:last-child{border-bottom:0;padding-bottom:0}
+.news-log time{font-size:.76rem;color:var(--gold-d);font-weight:800}
+.news-log b{display:block;font-size:.9rem;color:var(--ink);margin-bottom:.15rem}
+.news-log span{font-size:.8rem;color:var(--muted)}
+.partner-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.9rem}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;text-align:center;
+  font-weight:800;font-size:.86rem;color:var(--navy2);letter-spacing:.5px;
+}
+.partner small{display:block;font-weight:500;font-size:.7rem;color:#9aa4b8;letter-spacing:0;margin-top:.2rem}
+
+/* ---------- 数据条 ---------- */
+.stat-band{background:var(--navy);border-radius:var(--radius);padding:clamp(1.4rem,3vw,2.2rem);color:#fff;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.2rem;text-align:center}
+.stat-band b{display:block;font-size:clamp(1.6rem,3.2vw,2.3rem);color:var(--gold);letter-spacing:-.5px}
+.stat-band span{font-size:.8rem;color:#c3cfe6}
+
+/* ---------- 页脚 ---------- */
+footer{background:#111c31;color:#aebbd4;padding:clamp(2.4rem,4vw,3.4rem) 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+.foot-grid h4{color:#fff;font-size:.9rem;margin-bottom:.8rem;letter-spacing:.5px}
+.foot-grid ul{list-style:none;display:flex;flex-direction:column;gap:.5rem;font-size:.82rem}
+.foot-grid a:hover{color:var(--gold)}
+.foot-brand .logo-txt b{color:#fff}
+.foot-brand .logo-txt span{color:#7d8da9}
+.foot-brand p{font-size:.8rem;color:#8fa0bd;margin-top:.9rem;max-width:30em}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;font-size:.75rem;color:#77869f;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* ---------- 弹层 / Toast / 回顶 ---------- */
+.modal-mask{position:fixed;inset:0;background:rgba(9,16,30,.55);display:none;align-items:center;justify-content:center;z-index:200;padding:1rem}
+.modal-mask.open{display:flex}
+.modal{background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.5rem;position:relative;max-height:86vh;overflow:auto}
+.modal h4{color:var(--navy);font-size:1.05rem;margin-bottom:.4rem}
+.modal p{font-size:.86rem}
+.modal .close{position:absolute;right:.8rem;top:.6rem;border:0;background:transparent;font-size:1.3rem;cursor:pointer;color:#9aa4b8;line-height:1}
+.modal .field{margin-top:.9rem}
+.modal .field label{display:block;font-size:.78rem;font-weight:700;color:var(--navy2);margin-bottom:.3rem}
+.modal input,.modal textarea{width:100%;border:1.5px solid var(--line);border-radius:9px;padding:.55em .7em;font-family:inherit;font-size:.86rem;outline:0;color:var(--ink)}
+.modal input:focus,.modal textarea:focus{border-color:var(--navy)}
+.modal .modal-acts{margin-top:1.1rem;display:flex;gap:.6rem;justify-content:flex-end}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--navy);color:#fff;font-size:.84rem;font-weight:600;padding:.6em 1.2em;border-radius:999px;
+  z-index:300;transition:.3s;box-shadow:0 12px 28px rgba(9,16,30,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;border:0;
+  background:var(--gold);color:var(--navy);font-size:1.1rem;font-weight:900;cursor:pointer;
+  box-shadow:0 10px 24px rgba(242,193,78,.45);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-visual{order:-1}
+  .hero-float{left:auto;right:8px;bottom:-14px}
+  .video-grid,.topic-grid,.author-grid,.comment-grid,.partner-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .essay-grid{grid-template-columns:minmax(0,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .nav{display:none}
+  .burger{display:block}
+  .search-box input{width:110px}
+  .hero-stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:640px){
+  :root{--head-h:104px}
+  .video-grid,.topic-grid,.author-grid,.comment-grid,.partner-row,.stat-band,.foot-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-stats{grid-template-columns:minmax(0,1fr)}
+  .list-item{grid-template-columns:32px minmax(0,1fr);row-gap:.4rem}
+  .list-item .act-row{grid-column:1 / -1;border-top:0;padding-top:0}
+  .hd-tools .search-box{display:none}
+  .sec-head{align-items:flex-start}
+  .news-log li{grid-template-columns:72px minmax(0,1fr)}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-head">
+  <div class="notice">
+    <div class="wrap">
+      <span class="pill">官方公告</span>
+      <span class="notice-track">11/27 新增「韩语职场剧字幕工程包 Vol.7」共 18 条时间轴已上线；日文字幕校对志愿者第 12 期报名今日开启；「字幕八通·冬季创作者激励」投稿通道同步开放。</span>
+    </div>
+  </div>
+  <header class="site-header">
+    <div class="wrap hd-inner">
+      <a class="logo" href="#top" aria-label="返回顶部">
+        <span class="logo-mark">八通</span>
+        <span class="logo-txt"><b>中韩日产字幕八通</b><span>SUBTITLE · OFFICIAL</span></span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#about">品牌介绍</a>
+        <a href="#videos">视频内容</a>
+        <a href="#essay">关键词解析</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#comments">社区口碑</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+      <div class="hd-tools">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索字幕 / 剧集 / 作者" aria-label="站内搜索">
+          <button type="button" id="searchBtn" aria-label="执行搜索">⌕</button>
+        </div>
+        <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav class="mobile-nav wrap" id="mobileNav" aria-label="移动端导航">
+      <a href="#about">品牌介绍</a>
+      <a href="#videos">视频内容</a>
+      <a href="#essay">关键词解析</a>
+      <a href="#topics">专题企划</a>
+      <a href="#authors">创作者</a>
+      <a href="#comments">社区口碑</a>
+      <a href="#news">企业动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="wrap"><div class="search-tip" id="searchTip"></div></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- ================= S2 首屏 ================= -->
+  <section class="hero" id="about">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="hero-badge">◆ 中韩日产字幕八通 · 官方网站</span>
+          <h1>中韩日产字幕八通：为多语视频搭建<em>可信赖</em>的字幕内容生态</h1>
+          <p class="hero-lead">
+            我们是一家专注中、韩、日三语字幕整理、校对与视频传播的品牌，以官方发布的标准、原创正版的态度，
+            为字幕创作者与观众持续搭建高清、专业、有温度的垂直领域内容平台。
+          </p>
+          <p class="hero-lead">
+            作为深耕字幕行业多年的企业，中韩日产字幕八通官网以「八通」为理念——四语互通、八方通达，
+            让每一段对话都能被准确理解，让每一份创作都值得被认真对待。
+          </p>
+          <div class="hero-actions">
+            <a class="btn gold" href="#videos">浏览精品视频</a>
+            <a class="btn ghost" href="#essay">了解字幕理念</a>
+            <button class="btn ghost" type="button" data-open="submitModal">投稿入口</button>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat"><b>3</b><span>语种字幕体系</span></div>
+            <div class="hero-stat"><b>12.6万</b><span>累计字幕条目</span></div>
+            <div class="hero-stat"><b>4.9 / 5</b><span>社区口碑评分</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="frame">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 550'%3E%3Cdefs%3E%3ClinearGradient id='bg' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230f1c36'/%3E%3Cstop offset='1' stop-color='%23273f6b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='550' fill='url(%23bg)'/%3E%3Cg opacity='.5'%3E%3Ccircle cx='640' cy='110' r='120' fill='%23f2c14e' opacity='.18'/%3E%3Ccircle cx='130' cy='450' r='160' fill='%235c8bff' opacity='.16'/%3E%3C/g%3E%3Crect x='70' y='120' width='420' height='250' rx='14' fill='%230a1426' stroke='%23335086' stroke-width='2'/%3E%3Crect x='92' y='146' width='376' height='160' rx='8' fill='%231a2a45'/%3E%3Crect x='112' y='170' width='140' height='16' rx='8' fill='%23f2c14e'/%3E%3Crect x='112' y='200' width='240' height='12' rx='6' fill='%23c9d6ee' opacity='.8'/%3E%3Crect x='112' y='224' width='300' height='12' rx='6' fill='%23849ac1' opacity='.7'/%3E%3Crect x='112' y='248' width='200' height='12' rx='6' fill='%23849ac1' opacity='.55'/%3E%3Crect x='92' y='318' width='376' height='30' rx='6' fill='%230f1c36'/%3E%3Crect x='112' y='328' width='90' height='10' rx='5' fill='%232fbf71'/%3E%3Crect x='212' y='328' width='60' height='10' rx='5' fill='%23f2c14e'/%3E%3Crect x='530' y='160' width='200' height='270' rx='16' fill='%23f7f9fd'/%3E%3Crect x='550' y='184' width='90' height='14' rx='7' fill='%231b2a4a'/%3E%3Crect x='550' y='212' width='160' height='10' rx='5' fill='%23c9d2e2'/%3E%3Crect x='550' y='232' width='120' height='10' rx='5' fill='%23c9d2e2'/%3E%3Crect x='550' y='262' width='160' height='64' rx='8' fill='%23eef2fa'/%3E%3Crect x='562' y='276' width='70' height='9' rx='4' fill='%232b4470'/%3E%3Crect x='562' y='294' width='120' height='8' rx='4' fill='%23b6c1d6'/%3E%3Crect x='550' y='342' width='160' height='64' rx='8' fill='%23eef2fa'/%3E%3Crect x='562' y='356' width='86' height='9' rx='4' fill='%232b4470'/%3E%3Crect x='562' y='374' width='104' height='8' rx='4' fill='%23b6c1d6'/%3E%3C/svg%3E" alt="中韩日产字幕八通品牌主视觉：三语字幕工程台与移动端字幕预览界面">
+          </div>
+          <div class="hero-float"><span class="dot"></span>字幕校对室 · 今日 6 条工程更新</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S3 视频内容 ================= -->
+  <section id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="hr-gold"></div>
+          <div class="eyebrow">Featured Videos</div>
+          <h2>精品内容：中韩日产字幕八通的视频发布现场</h2>
+          <p>由官方剪辑团队与社区创作者共同完成的多语字幕视频，覆盖剧集解析、翻译实录、校对技巧与新番速递，所有素材均为原创整理、正版标注、高清呈现。</p>
+        </div>
+        <button class="btn ghost dark sm" type="button" data-open="submitModal">我要投稿</button>
+      </div>
+
+      <div class="video-grid">
+        <article class="video-card">
+          <div class="video-cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%2315253f'/%3E%3Cg opacity='.85'%3E%3Crect x='40' y='40' width='250' height='150' rx='10' fill='%23203a63'/%3E%3Crect x='60' y='64' width='120' height='12' rx='6' fill='%23f2c14e'/%3E%3Crect x='60' y='88' width='190' height='9' rx='4' fill='%23a9bcdd'/%3E%3Crect x='60' y='106' width='150' height='9' rx='4' fill='%2387a0c8'/%3E%3Crect x='60' y='130' width='180' height='42' rx='6' fill='%23122style'/%3E%3C/g%3E%3Crect x='330' y='40' width='270' height='280' rx='12' fill='%23f4f7fc'/%3E%3Crect x='352' y='66' width='120' height='14' rx='7' fill='%231b2a4a'/%3E%3Crect x='352' y='96' width='226' height='10' rx='5' fill='%23c8d3e6'/%3E%3Crect x='352' y='116' width='180' height='10' rx='5' fill='%23c8d3e6'/%3E%3Crect x='352' y='150' width='226' height='52' rx='8' fill='%23e7edf8'/%3E%3Crect x='366' y='164' width='90' height='10' rx='5' fill='%232b4470'/%3E%3Crect x='366' y='182' width='160' height='8' rx='4' fill='%23b3c1d8'/%3E%3Crect x='352' y='218' width='226' height='52' rx='8' fill='%23e7edf8'/%3E%3Crect x='366' y='232' width='70' height='10' rx='5' fill='%232b4470'/%3E%3Crect x='366' y='250' width='140' height='8' rx='4' fill='%23b3c1d8'/%3E%3C/svg%3E" alt="韩语职场剧字幕工程解析视频封面：左侧双语原文对照右侧字幕工程列表">
+            <span class="dur">18:42</span><span class="play-ic">▶</span>
+          </div>
+          <div class="video-body">
+            <div><span class="tag gold">热门</span><span class="tag">经验分享</span><span class="tag">韩语</span></div>
+            <h3>韩语职场剧 18 分钟字幕全流程：断句、敬语与时轴压缩</h3>
+            <p>从韩语敬语层级判断切入，演示如何在一集 60 分钟剧集中把冗余信息压进两行字幕，同时保留角色语气的分寸感。</p>
+            <div class="meta-row"><span class="author">@韩语字幕工坊</span><span>播放 42.7万</span><span>点赞 2.3万</span><span>收藏 1.1万</span></div>
+            <div class="act-row">
+              <button class="act" type="button" data-like>👍 点赞 <span>2.3万</span></button>
+              <button class="act fav" type="button" data-fav>♡ 收藏</button>
+              <button class="act" type="button" data-share>↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="video-card">
+          <div class="video-cover">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 360'%3E%3Crect width='640' height='360' fill='%23fdf6e6'/%3E%3Ccircle cx='520' cy='80' r='110' fill='%23f7d78a' opacity='.7'/%3E%3Crect x='50' y='70' width='320' height='220' rx='12' fill='%23ffffff' stroke='%23e3c98f' stroke-width='2'/%3E%3Crect x='76' y='96' width='120' height='12' rx='6' fill='%23a07524'/%3E%3Crect x='76' y='124' width='260' height='9' rx='4' fill='%23cbb389'/%3E%3Crect x='76' y='144' width='220' height='9' rx='4' fill='%23cbb389'/%3E%3Crect x='76' y='178' width='260' height='48' rx='8' fill='%23fdf3d8'/%3E%3Crect x='90' y='192' width='80' height='10' rx='5' fill='%23a07524'/%3E%3Crect x='90' y='210' width='180' height='8' rx='4' fill='%23d6c091'/%3E%3Crect x='410' y='120' width='180' height='170' rx='12' fill='%2315253f'/%3E%3Crect x='428' y='142' width='90' height='12' rx='6' fill='%23f2c14e'/%3E%3Crect x='428' y='168' width='140' height='9' rx='4' fill='%236f89b4'/%3E%3Crect x='428' y='188' width='110' height='9' rx='4' fill='%236f89b4'/%3E%3Crect x='428' y='216' width='144' height='46' rx='6' fill='%23203a63'/%3E%3C/svg%3E" alt="日文字幕校对实操视频封面：白色校对稿与深色剪辑界面并置">
+            <span class="dur">21:15</span><span class="play-ic">▶</span>
+          </div>
+          <div class="video-body">
+            <div><span class="tag gold">官方发布</span><span class="tag">教程干货</span><span class="tag">日语</span></div>
+            <h3>日文字幕校对实操课：汉字读音、方言口音与译注标注边界</h3>
+            <p>以三集日剧真实稿件为样本，逐句拆解译注该不该加、该加在哪一行，以及如何避免观众注意力被注释拽走。</p>
+            <div class="meta-row"><span class="author">@东京字幕笔记</span><span>播放 28.4万</span><span>点赞 1.7万</span><span>收藏 8900</span></div>
+            <div class="act-row">
+              <button class="act" type="button" data-like>👍 点赞 <span>1.7万</span></button>
+              <button class="act fav" type="button" data-fav>♡ 收藏</button>
+              <button class="act" type="button" data-share>↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="list-items">
+        <article class="list-item">
+          <span class="no">01</span>
+          <div>
+            <h4>中韩双语综艺字幕速递：笑点翻译的三种取舍方案</h4>
+            <div class="sub"><b>@双语厨房</b><span>播放 19.6万</span><span>标签：综艺 / 语言梗</span></div>
+          </div>
+          <div class="act-row" style="border:0;padding:0">
+            <button class="act" type="button" data-like>👍 <span>9800</span></button>
+            <button class="act fav" type="button" data-fav>♡</button>
+          </div>
+        </article>
+        <article class="list-item">
+          <span class="no">02</span>
+          <div>
+            <h4>字幕时间轴精度测试：从 25fps 到 23.976fps 的坑位合集</h4>
+            <div class="sub"><b>@帧率研究所</b><span>播放 15.2万</span><span>标签：技术 / 教程</span></div>
+          </div>
+          <div class="act-row" style="border:0;padding:0">
+            <button class="act" type="button" data-like>👍 <span>7400</span></button>
+            <button class="act fav" type="button" data-fav>♡</button>
+          </div>
+        </article>
+        <article class="list-item">
+          <span class="no">03</span>
+          <div>
+            <h4>中日同传字幕模拟：口播节奏如何适配成句断点</h4>
+            <div class="sub"><b>@同传阿岚</b><span>播放 12.8万</span><span>标签：现场 / 深度测评</span></div>
+          </div>
+          <div class="act-row" style="border:0;padding:0">
+            <button class="act" type="button" data-like>👍 <span>6300</span></button>
+            <button class="act fav" type="button" data-fav>♡</button>
+          </div>
+        </article>
+        <article class="list-item">
+          <span class="no">04</span>
+          <div>
+            <h4>字幕八通幕后：一个 40 人校对小组如何在一周内交付</h4>
+            <div class="sub"><b>@八通编辑部</b><span>播放 11.4万</span><span>标签：创作幕后 / 企业</span></div>
+          </div>
+          <div class="act-row" style="border:0;padding:0">
+            <button class="act" type="button" data-like>👍 <span>5100</span></button>
+            <button class="act fav" type="button" data-fav>♡</button>
+          </div>
+        </article>
+        <article class="list-item">
+          <span class="no">05</span>
+          <div>
+            <h4>韩语新剧首播速递：同一句台词的五种中文译法对比</h4>
+            <div class="sub"><b>@首尔放映室</b><span>播放 9.7万</span><span>标签：新番 / 深度测评</span></div>
+          </div>
+          <div class="act-row" style="border:0;padding:0">
+            <button class="act" type="button" data-like>👍 <span>4300</span></button>
+            <button class="act fav" type="button" data-fav>♡</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 关键词解析（800字以上） ================= -->
+  <section id="essay">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="hr-gold"></div>
+          <div class="eyebrow">Brand Insight</div>
+          <h2>深度解析：中韩日产字幕八通为何被越来越多的观众选择</h2>
+          <p>作为中韩日产字幕八通的官方网站，我们把「八通」拆成可被检验的标准：语种互通、时间轴互通、术语互通、社区互通。</p>
+        </div>
+      </div>
+
+      <div class="essay-grid">
+        <div class="essay">
+          <h3>一、从「能看懂」到「看得准」：字幕八通的行业定位</h3>
+          <p>在视频内容极大丰富的今天，观众对字幕的要求早已不是「有几行字就够了」。中韩日产字幕八通从成立之初就把自己定位在<strong class="kw">垂直领域</strong>的字幕整理与传播上：只做中、韩、日三语的视频字幕，只做经过校对与授权确认的内容，只做能被社区长期复用的字幕资产。这个定位听起来保守，但正是这种保守让品牌在行业内形成了清晰的辨识度。</p>
+          <p>我们常被问到一个问题：为什么不扩大语种？答案在于「深耕」二字。三语字幕看似范围不大，实际涉及的难点非常密集——韩语的敬语层级会随人物关系微妙变化，日语的省略主语与方言口音会给断句带来压力，中文的书面语与口语边界又决定了字幕是「像台词」还是「像说明文」。这些细节无法靠一套通用流程解决，只能靠长期在同一个垂直领域里反复打磨。中韩日产字幕八通选择把资源集中在这些细节上，才逐步形成了今天被用户称为「准」的口碑。</p>
+          <p>作为一家<strong class="kw">持续运营</strong>的字幕企业，我们并不把字幕看作一次性交付物。每一部作品的字幕工程都会被归档成可检索的资产：术语表、角色称谓表、时间轴基准、译注规则，全部留存在内容生态里。新人创作者加入时，可以直接复用这些沉淀，而不是从零开始。这种组织方式让平台的产出稳定性明显高于零散的个人协作。</p>
+
+          <div class="quote">「八通」不是口号，而是一套可以被复盘的工作方法：语种通、术语通、时间通、声画通、注释通、风格通、协作通、反馈通。</div>
+
+          <h3>二、中韩日产字幕八通的内容生态：官方发布与社区共创并行</h3>
+          <p>很多字幕站点的困境是「官方内容太慢、社区内容太散」。中韩日产字幕八通的解法是把两者放进同一条生产线：官方团队负责重点剧集与品牌专题的<strong class="kw">官方发布</strong>，保证品质下限；社区创作者负责新番速递、冷门作品与玩法实验，提供内容广度。两边共用同一套术语库与校对规范，因此风格不会割裂。</p>
+          <p>以韩语剧集为例，官方会在首播 24 小时内发布基础字幕，社区创作者则可以在 72 小时内提交「精校版本」，补充语气词、方言注释与文化背景。精校版通过审核后会获得官方标识，并进入推荐位。这个机制让<strong class="kw">创作者</strong>有明确的成长路径，也让观众在不同需求下都能找到合适的版本。我们内部把这个过程称为「接力」，而不是「取代」。</p>
+          <p>日文字幕侧的重点则是译注管理。日本影视作品中大量出现地域方言、职业术语与时代背景，注释过多会打断观感，注释过少又会造成理解断层。中韩日产字幕八通为此建立了分级注释规范：一级注释只保留影响剧情理解的信息，二级注释用于文化补充，三级注释收进延伸阅读。观众可以在播放器里自行选择注释密度，这也是平台被评价为「专业」的原因之一。</p>
+
+          <h3>三、品质从哪里来：字幕八通的四道质检与数据反馈</h3>
+          <p>字幕品质不是靠某一位大神撑起来的。中韩日产字幕八通设置了四道质检：第一道是译者自校，重点看语义与语气；第二道是双语对照，韩日原文与中文译文逐句比对；第三道是播放实测，检查字幕是否遮挡画面关键信息、是否超出安全区；第四道是社区反馈，上线后 48 小时内收集观众报错并集中修订。四道流程走完，一条字幕才真正算「上线」。</p>
+          <p>我们同时用数据辅助判断。平台会统计每条字幕的报错率、收藏率与完播率，形成作品口碑档案。报错率高的条目会进入回炉清单，收藏率高的条目会被整理成教学案例，完播率异常则提示可能是断句节奏出了问题。这些数据不用于排名，而是用于改进。很多<strong class="kw">用户首选</strong>的评价，其实来自这些看不见的修订记录。</p>
+          <p>在技术层面，中韩日产字幕八通还维护着一套<strong class="kw">高清</strong>时间轴基准。不同来源的片源帧率并不统一，25fps、24fps、23.976fps 混用会导致字幕整体漂移。我们的做法是为每个片源建立独立的时间轴档案，导出前统一校验偏移量。听起来琐碎，但这恰恰是观众最容易察觉、也最容易被忽视的体验细节。</p>
+
+          <h3>四、品牌与社区：让字幕有温度，也有边界</h3>
+          <p>中韩日产字幕八通并不想把社区做成一个热闹的流量池。我们更在意的是<strong class="kw">真实</strong>与<strong class="kw">陪伴</strong>——观众在追一部剧的时候，愿意顺手看一眼字幕背后的译者是谁，愿意在评论区留下一句「这句翻译救了我」。这些互动看起来微不足道，却构成了内容生态最稳定的部分。</p>
+          <p>因此平台设置了明确的边界：所有内容必须标注来源与授权状态，未确认授权的作品不进入推荐；译注可以表达理解，但不替代原作立场；创作者之间可以讨论译法，但不进行人身攻击。我们相信，只有在边界清晰的环境里，字幕这门手艺才可能被认真对待，也才可能吸引更多年轻人加入。作为一家有<strong class="kw">社会责任</strong>意识的企业，我们愿意把这份耐心继续投入下去，让中韩日产字幕八通的品牌故事，由一条一条准确的字幕写出来。</p>
+        </div>
+
+        <aside class="side-note">
+          <h4>八通标准 · 速览</h4>
+          <ul>
+            <li><b>语种通</b>中 / 韩 / 日三语互译与对照</li>
+            <li><b>术语通</b>统一术语表与角色称谓库</li>
+            <li><b>时间通</b>多帧率时间轴校准机制</li>
+            <li><b>声画通</b>字幕安全区与遮挡检测</li>
+            <li><b>注释通</b>三级译注分级管理</li>
+            <li><b>风格通</b>口语与书面语边界规范</li>
+            <li><b>协作通</b>官方与社区共用生产线</li>
+            <li><b>反馈通</b>48 小时报错集中修订</li>
+          </ul>
+        </aside>
+      </div>
+
+      <div class="stat-band" style="margin-top:1.6rem">
+        <div><b>12.6万</b><span>累计字幕条目（含精校版）</span></div>
+        <div><b>3,800+</b><span>在册字幕创作者</span></div>
+        <div><b>4.9 / 5</b><span>社区口碑综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S4 专题企划 ================= -->
+  <section id="topics" style="background:#eef2f9">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="hr-gold"></div>
+          <div class="eyebrow">Special Projects</div>
+          <h2>专题企划：中韩日产字幕八通的长期栏目</h2>
+          <p>三个持续更新的栏目，把字幕从「成品」变成「可学习的过程」，也是平台原创内容的主要来源。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="card topic">
+          <span class="status">更新中 · 第 12 期</span>
+          <h3>三语对照实验室</h3>
+          <p>同一段原片，分别给出中、韩、日三版字幕，逐句对照差异，讨论哪些信息在转译中被保留、被压缩、被改写。</p>
+          <ul>
+            <li>韩语敬语降级时，中文如何补足关系感</li>
+            <li>日语省略主语的三种中文补全策略</li>
+            <li>综艺笑点的文化前置信息该放哪一行</li>
+          </ul>
+        </article>
+        <article class="card topic">
+          <span class="status">更新中 · 第 8 期</span>
+          <h3>校对室的一周</h3>
+          <p>记录官方校对小组的真实工作节奏：从接片、分轨、初校、复校到上线，展示一条字幕从草稿到成品的完整路径。</p>
+          <ul>
+            <li>40 人小组如何拆分一部长剧的校对任务</li>
+            <li>报错清单里出现频率最高的五类问题</li>
+            <li>精校版本审核的标准与边界</li>
+          </ul>
+        </article>
+        <article class="card topic">
+          <span class="status soon">预热 · 第 1 期</span>
+          <h3>新人字幕挑战赛</h3>
+          <p>面向刚入门的字幕爱好者，提供统一片源与评分维度，参赛作品由官方与社区共同评审，优秀作品进入推荐位。</p>
+          <ul>
+            <li>报名与上传通道同步开启</li>
+            <li>评分维度：准确度、断句、注释、可读性</li>
+            <li>获奖者可参与官方专题共创</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S5 创作者 ================= -->
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="hr-gold"></div>
+          <div class="eyebrow">Creators</div>
+          <h2>创作者矩阵：中韩日产字幕八通的在册字幕作者</h2>
+          <p>他们来自翻译、影视、语言教学等不同背景，共同点是愿意为一行字幕反复推敲。</p>
+        </div>
+      </div>
+      <div class="author-grid">
+        <article class="author-card">
+          <span class="avatar" style="background:linear-gradient(135deg,#1b2a4a,#3c5f9e)">韩</span>
+          <div>
+            <div class="a-head"><b>韩语字幕工坊</b><span>韩语剧集 · 精校</span></div>
+            <div class="a-stat"><span>作品 <b>186</b></span><span>粉丝 <b>8.4万</b></span></div>
+            <p>主攻韩语职场剧与家庭剧的字幕精校，擅长处理敬语层级与长句断点。入行六年，坚持每集上线前通读一遍原文，认为字幕的第一原则是「不抢戏」。</p>
+            <div class="a-actions"><button class="act" type="button" data-author="韩语字幕工坊">查看作者档案</button></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <span class="avatar" style="background:linear-gradient(135deg,#a07524,#e0b355)">东</span>
+          <div>
+            <div class="a-head"><b>东京字幕笔记</b><span>日语影视 · 译注</span></div>
+            <div class="a-stat"><span>作品 <b>142</b></span><span>粉丝 <b>6.9万</b></span></div>
+            <p>日语字幕译注方向创作者，关注方言、职业术语与时代背景的注释边界。主张注释要为理解服务，而不是展示译者的知识量，作品以克制著称。</p>
+            <div class="a-actions"><button class="act" type="button" data-author="东京字幕笔记">查看作者档案</button></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <span class="avatar" style="background:linear-gradient(135deg,#2f7d5e,#5fb98d)">帧</span>
+          <div>
+            <div class="a-head"><b>帧率研究所</b><span>技术向 · 时间轴</span></div>
+            <div class="a-stat"><span>作品 <b>97</b></span><span>粉丝 <b>4.2万</b></span></div>
+            <p>专注字幕技术细节：帧率、编码、字体安全区与播放器兼容性。作品多为实操演示，帮助大量新人避开时间轴漂移与字幕遮挡问题。</p>
+            <div class="a-actions"><button class="act" type="button" data-author="帧率研究所">查看作者档案</button></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <span class="avatar" style="background:linear-gradient(135deg,#8a3f66,#cf7aa3)">双</span>
+          <div>
+            <div class="a-head"><b>双语厨房</b><span>综艺 · 语言梗</span></div>
+            <div class="a-stat"><span>作品 <b>121</b></span><span>粉丝 <b>5.6万</b></span></div>
+            <p>擅长综艺与访谈类字幕，尤其关注笑点与语言梗的跨文化转译。习惯为每个梗准备两到三种译法，再根据上下文选择最不打断节奏的一种。</p>
+            <div class="a-actions"><button class="act" type="button" data-author="双语厨房">查看作者档案</button></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <span class="avatar" style="background:linear-gradient(135deg,#4a4f8c,#7f86d6)">岚</span>
+          <div>
+            <div class="a-head"><b>同传阿岚</b><span>现场 · 口播字幕</span></div>
+            <div class="a-stat"><span>作品 <b>74</b></span><span>粉丝 <b>3.1万</b></span></div>
+            <p>中日同传背景，现专注口播类视频的字幕适配，研究说话节奏与断句位置的匹配关系，作品多为现场记录与复盘分析。</p>
+            <div class="a-actions"><button class="act" type="button" data-author="同传阿岚">查看作者档案</button></div>
+          </div>
+        </article>
+        <article class="author-card">
+          <span class="avatar" style="background:linear-gradient(135deg,#1b2a4a,#f2c14e)">编</span>
+          <div>
+            <div class="a-head"><b>八通编辑部</b><span>官方 · 品牌内容</span></div>
+            <div class="a-stat"><span>作品 <b>203</b></span><span>粉丝 <b>12.3万</b></span></div>
+            <p>中韩日产字幕八通官方编辑团队，负责品牌专题、创作者访谈与官方发布。致力于把字幕制作过程讲清楚，让更多观众理解一行字幕背后的工作量。</p>
+            <div class="a-actions"><button class="act" type="button" data-author="八通编辑部">查看作者档案</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S6 评价（双列短评） ================= -->
+  <section id="comments" style="background:#eef2f9">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="hr-gold"></div>
+          <div class="eyebrow">Community Voice</div>
+          <h2>社区口碑：中韩日产字幕八通的真实用户评价</h2>
+          <p>来自追剧观众、字幕爱好者与语言学习者的不同声音，评价维度与长度各不相同。</p>
+        </div>
+      </div>
+      <div class="comment-grid">
+        <article class="comment">
+          <div class="c-top"><span class="c-av" style="background:#1b2a4a">林</span><b>林间追剧</b><span class="stars">★★★★★</span></div>
+          <p>韩语剧的字幕终于不用在两种译法之间反复横跳了。中韩日产字幕八通的精校版会标出敬语变化，看人物关系剧情顺很多。</p>
+        </article>
+        <article class="comment">
+          <div class="c-top"><span class="c-av" style="background:#a07524">陈</span><b>陈小满</b><span class="stars">★★★★★</span></div>
+          <p>日文字幕的注释分级设计非常贴心。我这种日语刚开始学的人，开二级注释看得懂；陪家人看的时候关掉注释也不影响。</p>
+        </article>
+        <article class="comment">
+          <div class="c-top"><span class="c-av" style="background:#2f7d5e">K</span><b>Kori_0713</b><span class="stars">★★★★☆</span></div>
+          <p>时间轴校准做得比我用过的其他平台稳，但个别冷门片的更新节奏偏慢，希望能快一点。综合还是愿意等。</p>
+        </article>
+        <article class="comment">
+          <div class="c-top"><span class="c-av" style="background:#8a3f66">周</span><b>周末放映员</b><span class="stars">★★★★★</span></div>
+          <p>专题「三语对照实验室」我每期都看，把同一句台词三种译法摆在一起，比自己闷头翻有用多了，像上了一门小课。</p>
+        </article>
+        <article class="comment">
+          <div class="c-top"><span class="c-av" style="background:#4a4f8c">阿</span><b>阿茶的猫</b><span class="stars">★★★★☆</span></div>
+          <p>投稿流程清晰，审核反馈会指出具体哪一句断句有问题，不是一句「不通过」打发人，这点赢得好感。</p>
+        </article>
+        <article class="comment">
+          <div class="c-top"><span class="c-av" style="background:#1b2a4a">Z</span><b>Zero字幕组</b><span class="stars">★★★★★</span></div>
+          <p>我们组把八通的术语库当参考标准用了半年，跨组协作扯皮明显减少，角色称谓统一之后串剧感基本没了。</p>
+        </article>
+        <article class="comment">
+          <div class="c-top"><span class="c-av" style="background:#a07524">何</span><b>何以解语</b><span class="stars">★★★★★</span></div>
+          <p>喜欢这里的边界感：不吹「全网最快」，而是老老实实标来源、标授权状态。这种认真在字幕圈挺稀缺的。</p>
+        </article>
+        <article class="comment">
+          <div class="c-top"><span class="c-av" style="background:#2f7d5e">M</span><b>Miya学韩语</b><span class="stars">★★★★☆</span></div>
+          <p>拿字幕做听力练习很方便，中韩对照能直接看到原文。希望以后能加个逐句回放的练习模式，就更好了。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= S7 企业动态 + 合作 + FAQ ================= -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="hr-gold"></div>
+          <div class="eyebrow">Updates</div>
+          <h2>企业动态与平台更新：中韩日产字幕八通的近期发布</h2>
+          <p>官方发布节奏、功能迭代与社区活动的公开记录。</p>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.6rem" class="news-grid">
+        <div class="card" style="padding:1.4rem">
+          <ul class="news-log">
+            <li><time>2026 / 11 / 27</time><div><b>韩语职场剧字幕工程包 Vol.7 上线</b><span>新增 18 条时间轴与 46 条术语，精校版同步开放下载。</span></div></li>
+            <li><time>2026 / 11 / 21</time><div><b>日文字幕校对志愿者第 12 期报名开启</b><span>本期计划招募 30 人，需通过基础校对测试。</span></div></li>
+            <li><time>2026 / 11 / 15</time><div><b>播放器注释密度开关全量上线</b><span>观众可自行选择一级、二级或关闭注释。</span></div></li>
+            <li><time>2026 / 11 / 08</time><div><b>「新人字幕挑战赛」预热页发布</b><span>统一片源与评分维度已公开，报名通道 12 月开放。</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="margin-bottom:.9rem">合作品牌与机构</h3>
+          <div class="partner-row" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+            <div class="partner">海上影院<small>内容合作</small></div>
+            <div class="partner">言几语言<small>术语共建</small></div>
+            <div class="partner">帧里工作室<small>技术支持</small></div>
+            <div class="partner">青禾书社<small>文化专栏</small></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="faq" style="margin-top:2.4rem">
+        <div class="hr-gold"></div>
+        <div class="eyebrow">FAQ</div>
+        <h2 style="margin-bottom:1.2rem">常见问题：中韩日产字幕八通官网使用说明</h2>
+        <div class="faq">
+          <details><summary>平台的字幕来源与授权情况如何标注？</summary><p>每条字幕都会标明来源与授权状态。官方发布内容由团队直接制作或取得授权；社区提交内容需在投稿时填写来源说明，未确认授权的作品不进入推荐位。</p></details>
+          <details><summary>如何参与字幕投稿？需要具备什么条件？</summary><p>通过页面中的投稿入口提交即可。建议至少熟悉中、韩、日其中一种语言与另一种语言的对照关系，并能独立完成时间轴。投稿后会经过四道质检中的前两道，反馈通常在三到五个工作日内给出。</p></details>
+          <details><summary>精校版和基础版有什么区别？</summary><p>基础版保证语义准确与时间轴可用；精校版额外处理语气词、方言注释、文化背景与断句节奏，并经过双语对照复核。观众可自行切换版本。</p></details>
+          <details><summary>字幕中的译注可以关闭吗？</summary><p>可以。播放器提供注释密度开关，分为一级注释、二级注释与关闭三档。一级只保留影响剧情理解的信息，二级包含文化补充。</p></details>
+          <details><summary>我是语言学习者，能拿字幕做练习吗？</summary><p>可以，中韩、中日对照内容适合做阅读与听力练习。平台鼓励个人学习使用，但请勿将字幕二次上传或用于商业用途。</p></details>
+          <details><summary>发现字幕有错误怎么报错？</summary><p>在视频页点击分享旁的反馈入口，填写具体时间点与问题描述。平台会在 48 小时内集中处理并更新修订记录。</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="logo-mark">八通</span><span class="logo-txt"><b>中韩日产字幕八通</b><span>SUBTITLE · OFFICIAL</span></span></div>
+        <p>中韩日产字幕八通官方网站。专注中、韩、日三语字幕整理、校对与视频内容传播，以原创正版的态度持续运营高品质字幕内容生态。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#videos">精品视频</a></li>
+          <li><a href="#essay">关键词解析</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#authors">创作者矩阵</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与社区</h4>
+        <ul>
+          <li><a href="#" data-open="submitModal">投稿入口</a></li>
+          <li><a href="#comments">社区口碑</a></li>
+          <li><a href="#news">企业动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：brand@batong-subtitle.example</li>
+          <li>投稿咨询：submit@batong-subtitle.example</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li><a href="#" data-open="submitModal">提交合作意向</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中韩日产字幕八通 版权所有 · 持续运营中</span>
+      <span>备案号：示例备 00000000 号 · 官方发布 · 用户至上</span>
+    </div>
+  </div>
+</footer>
+
+<!-- 弹层：投稿 -->
+<div class="modal-mask" id="submitModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="close" type="button" data-close>×</button>
+    <h4 id="submitTitle">投稿 / 合作咨询</h4>
+    <p>填写基本信息即可提交，中韩日产字幕八通编辑部会在三个工作日内回复。</p>
+    <div class="field"><label for="fName">昵称</label><input id="fName" type="text" placeholder="你的称呼"></div>
+    <div class="field"><label for="fType">内容类型</label><input id="fType" type="text" placeholder="如：韩语剧集精校 / 日语译注"></div>
+    <div class="field"><label for="fMsg">说明</label><textarea id="fMsg" rows="3" placeholder="简单描述你的作品或合作需求"></textarea></div>
+    <div class="modal-acts">
+      <button class="btn ghost dark sm" type="button" data-close>取消</button>
+      <button class="btn sm" type="button" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<!-- 弹层：作者信息 -->
+<div class="modal-mask" id="authorModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <button class="close" type="button" data-close>×</button>
+    <h4 id="authorTitle">作者档案</h4>
+    <p id="authorBody"></p>
+    <div class="modal-acts"><button class="btn sm" type="button" data-close>知道了</button></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  mobileNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mobileNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+    }
+  });
+
+  /* 搜索反馈 */
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var searchBtn = document.getElementById('searchBtn');
+  var indexData = [
+    {t:'韩语职场剧字幕全流程', k:'韩语 剧集 精校 时间轴'},
+    {t:'日文字幕校对实操课', k:'日语 译注 校对 方言'},
+    {t:'综艺笑点翻译的三种取舍', k:'综艺 语言梗 双语'},
+    {t:'时间轴精度测试与帧率校准', k:'帧率 时间轴 技术'},
+    {t:'新人字幕挑战赛', k:'比赛 报名 创意 挑战'},
+    {t:'三语对照实验室专题', k:'专题 三语 对照'},
+    {t:'创作者矩阵与作者档案', k:'创作者 作者 社区'}
+  ];
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){ searchTip.textContent = '请输入字幕、剧集或作者关键词'; return; }
+    var hit = indexData.filter(function(item){
+      return item.t.indexOf(q) > -1 || item.k.indexOf(q) > -1;
+    });
+    if(hit.length){
+      searchTip.textContent = '匹配到 ' + hit.length + ' 条内容：' + hit[0].t + (hit.length > 1 ? ' 等' : '');
+    } else {
+      searchTip.textContent = '暂无「' + q + '」的直接结果，可试试「韩语」「日语」「时间轴」';
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('[data-like]');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var isOn = likeBtn.classList.toggle('on');
+      if(span){
+        var raw = span.textContent.replace(/[^\d.]/g,'');
+        var num = parseFloat(raw) || 0;
+        if(/万/.test(span.textContent)){
+          num = isOn ? num + 0.1 : Math.max(0, num - 0.1);
+          span.textContent = num.toFixed(1) + '万';
+        } else {
+          num = isOn ? num + 1 : Math.max(0, num - 1);
+          span.textContent = num;
+        }
+      }
+      toast(isOn ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+
+    /* 收藏 */
+    var favBtn = e.target.closest('[data-fav]');
+    if(favBtn){
+      var on = favBtn.classList.toggle('on');
+      if(favBtn.textContent.indexOf('收藏') > -1){
+        favBtn.textContent = on ? '♥ 已收藏' : '♡ 收藏';
+      } else {
+        favBtn.textContent = on ? '♥' : '♡';
+      }
+      toast(on ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+
+    /* 分享 */
+    var shareBtn = e.target.closest('[data-share]');
+    if(shareBtn){
+      var title = shareBtn.closest('article') ? (shareBtn.closest('article').querySelector('h3')||{}).textContent : '';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText((title || '中韩日产字幕八通') + ' — 官方网站').then(function(){
+          toast('链接已复制，可分享到微信 / 微博 / QQ');
+        }).catch(function(){
+          toast('分享到微信 / 微博 / QQ：链接已就绪');
+        });
+      } else {
+        toast('分享到微信 / 微博 / QQ：链接已就绪');
+      }
+      return;
+    }
+
+    /* 作者档案 */
+    var authorBtn = e.target.closest('[data-author]');
+    if(authorBtn){
+      var name = authorBtn.getAttribute('data-author');
+      var map = {
+        '韩语字幕工坊':'韩语剧集精校方向创作者，作品 186 部，粉丝 8.4 万。擅长敬语层级与长句断点处理，坚持每集上线前通读原文。',
+        '东京字幕笔记':'日语影视译注方向创作者，作品 142 部，粉丝 6.9 万。专注方言、职业术语与时代背景的注释边界，风格克制。',
+        '帧率研究所':'字幕技术向创作者，作品 97 部，粉丝 4.2 万。研究帧率、编码、字体安全区与播放器兼容性。',
+        '双语厨房':'综艺与访谈类字幕创作者，作品 121 部，粉丝 5.6 万。擅长笑点与语言梗的跨文化转译。',
+        '同传阿岚':'中日同传背景，作品 74 部，粉丝 3.1 万。研究口播节奏与断句位置的匹配关系。',
+        '八通编辑部':'中韩日产字幕八通官方编辑团队，作品 203 部，粉丝 12.3 万。负责品牌专题、创作者访谈与官方发布。'
+      };
+      document.getElementById('authorTitle').textContent = name;
+      document.getElementById('authorBody').textContent = map[name] || '该创作者的档案正在整理中。';
+      document.getElementById('authorModal').classList.add('open');
+      return;
+    }
+
+    /* 打开弹层 */
+    var opener = e.target.closest('[data-open]');
+    if(opener){
+      e.preventDefault();
+      var id = opener.getAttribute('data-open');
+      var target = document.getElementById(id);
+      if(target){ target.classList.add('open'); }
+      return;
+    }
+
+    /* 关闭弹层 */
+    if(e.target.closest('[data-close]')){
+      var mask = e.target.closest('.modal-mask');
+      if(mask){ mask.classList.remove('open'); }
+      return;
+    }
+    if(e.target.classList && e.target.classList.contains('modal-mask')){
+      e.target.classList.remove('open');
+    }
+  });
+
+  /* 提交 */
+  var submitSend = document.getElementById('submitSend');
+  if(submitSend){
+    submitSend.addEventListener('click', function(){
+      var n = document.getElementById('fName').value.trim();
+      if(!n){ toast('请填写昵称后再提交'); return; }
+      document.getElementById('submitModal').classList.remove('open');
+      toast('提交成功，编辑部将在三个工作日内回复');
+    });
+  }
+
+  /* 回顶 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Esc 关闭弹层 */
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      var opens = document.querySelectorAll('.modal-mask.open');
+      for(var i=0;i<opens.length;i++){ opens[i].classList.remove('open'); }
+    }
+  });
+})();
+</script>
+</body>
+  </html>
